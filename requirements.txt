@@ -1,0 +1,6 @@
+numpy>=1.26
+opencv-python-headless>=4.9
+pandas>=2.2
+scikit-image>=0.22
+# Only to train or use the YOLO model:
+# ultralytics>=8.3
